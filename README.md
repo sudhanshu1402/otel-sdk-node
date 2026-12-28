@@ -6,9 +6,11 @@
 
 </div>
 
-OpenTelemetry wiring for Node services: OTLP/gRPC traces, Pino logs stamped with the trace they happened in, periodic metrics, and a shutdown that actually flushes. Ships with a small Express app that exercises all of it.
+# From a Node.js log line to a distributed trace
 
-It's a thin configuration layer over the official `@opentelemetry/sdk-node`, not a reimplementation. The value is the wiring, which is the part that's easy to get subtly wrong.
+Start with a Pino log entry from an active span. Its trace ID connects the entry to the request. Its span ID identifies the operation that emitted it.
+
+This reference uses the official OpenTelemetry SDK. Follow [startup and exporters](src/telemetry.ts), then inspect [how trace fields are formatted](src/trace-format.ts).
 
 ## The problem
 
