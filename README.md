@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sudhanshu1402/otel-sdk-node/main/assets/hero.svg" width="100%" alt="otel-sdk-node as a trace waterfall: GET /checkout with child spans for auth, a Postgres query and a payments API call. A Redis span is missing because the module was imported before sdk.start() and never patched. Every Pino log line is stamped with trace_id and span_id." />
+<a href="https://sudhanshu1402.github.io/#demo/otel-sdk-node"><picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="100%" alt="otel-sdk-node · Can you trace this log? Try the interactive demo."></picture></a>
 
 [![CI](https://github.com/sudhanshu1402/otel-sdk-node/actions/workflows/ci.yml/badge.svg)](https://github.com/sudhanshu1402/otel-sdk-node/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
